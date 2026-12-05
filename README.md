@@ -28,6 +28,10 @@ Outside Nix, run `bun run dev` or `bun test` with Bun installed. The app has no 
 
 The Bun server checks GitHub’s paginated public contributor list and the latest 100 commits on the default branch. It matches known account handles and explicit `Co-authored-by` trailers using the rules in `github.js`. The requests use no credentials. GitHub applies unauthenticated request limits. Successful checks are reused for up to one minute. Commit credit is self-reported, and the result links to the commit containing it.
 
+## License
+
+The project is licensed under the [MIT License](LICENSE). The font and pig recordings retain their respective licenses below.
+
 ## Credits
 
 Pig recordings by Jarred Gibb, released under CC0 and trimmed for this app.
