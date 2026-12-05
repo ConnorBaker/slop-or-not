@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#d3b46b" />
+    <title>Slop or Not</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <form id="checker">
+        <div class="card-heading">
+          <h1>Slop <em>or</em> Not</h1>
+          <button id="sound" type="button" aria-pressed="true">Sound on</button>
+        </div>
+        <label class="sr-only" for="repo">Public GitHub repository URL</label>
+        <div class="entry">
+          <input
+            id="repo"
+            type="text"
+            inputmode="url"
+            autocomplete="url"
+            placeholder="Drop or paste repo URL"
+            required
+          />
+          <button type="submit">Check repo</button>
+        </div>
+        <div class="form-foot">
+          <span>Contributors + recent commit credits</span>
+          <div class="demos">
+            <button type="button" data-demo="slop">Try pigs</button
+            ><button type="button" data-demo="flowers">Try flowers</button>
+          </div>
+        </div>
+      </form>
+      <section class="field" id="field" aria-label="Farm scene">
+        <div class="land" aria-hidden="true">
+          <div class="pig left">
+            <div class="pig-stride">
+              <div class="pig-pose">
+                <img src="/pig.png" width="720" height="480" alt="" />
+                <canvas width="480" height="320"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="pig right">
+            <div class="pig-stride">
+              <div class="pig-pose">
+                <img src="/pig.png" width="720" height="480" alt="" />
+                <canvas width="480" height="320"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="trough">
+            <img class="trough-back" src="/trough.png" alt="" />
+            <div class="flowers"></div>
+            <div class="slop"></div>
+            <div class="splash"></div>
+            <img class="trough-front" src="/trough.png" alt="" />
+          </div>
+        </div>
+        <div class="result" role="status" aria-live="polite">
+          <strong id="verdict"></strong>
+          <span id="detail"></span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
